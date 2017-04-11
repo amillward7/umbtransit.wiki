@@ -1,0 +1,1 @@
+The color blue we are using is 0x005A8B.
