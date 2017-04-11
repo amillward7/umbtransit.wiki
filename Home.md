@@ -5,7 +5,7 @@ Text on top of the blue background should be white; i.e., (255, 255, 255) or 0xF
 UMass Boston Brand Manual:
 https://www.umb.edu/editor_uploads/images/creative_services/UMassBostonbrandmanual1-10.pdf
 Primary palette:
-UMASS BOSTON BLUE:(0,90,139) or 0x005A8B
+UMASS BOSTON BLUE:(0,90,139) or 0x005A8B \n
 UMASS BOSTON LIGHT BLUE:(160, 207, 235) or 0xA0CFEB
 Secondary Palette:
 UMASS BOSTON RED:(163, 63, 31) or 0xA33F1F
