@@ -14,4 +14,7 @@ UMASS BOSTON WARM GRAY:(152, 143, 134) or 0x988F86;
 UMASS BOSTON ORANGE:(212, 118, 0) or 0xD47600;
 UMASS BOSTON BEIGE:(167, 158, 112) or 0xA79E70;
 
+Java GraphicsEnvironment also provides:Franklin Gothic Book, Franklin Gothic Demi, and Franklin Gothic Heavy, three fonts that are similar to ITC Franklin Gothic STD Book, ITC Franklin Gothic STD Demi, and ITC Franklin Gothic STD Heavy. Those are the fonts that UMass recommends we use for headlines and signatures. For larger amounts of text it recommends we use Kepler STD which the GraphicsEnvironment does not have.
+
+
 
